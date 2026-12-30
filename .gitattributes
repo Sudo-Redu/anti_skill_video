@@ -1,0 +1,9 @@
+*.sh text eol=lf
+*.hpp text eol=lf linguist-language=C++
+*.cpp text eol=lf linguist-language=C++
+*.tsv text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.webp binary
+*.jpg binary
+*.ttf binary
