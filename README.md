@@ -9,8 +9,8 @@ A skill for **Google Antigravity** that makes animated vertical Shorts and Reels
 **Mac or Linux**, for all your Antigravity projects:
 
 ```bash
-git clone REPO_URL
-cd lok-katha-shorts
+git clone https://github.com/Sudo-Redu/anti_skill_video.git
+cd anti_skill_video
 sh install.sh
 ```
 
